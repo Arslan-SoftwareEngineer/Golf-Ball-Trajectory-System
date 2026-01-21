@@ -32,9 +32,9 @@ pip install -r requirements.txt
 The server handles the physics calculations. You must start this **first** so it can listen for incoming connections.
 
 ```bash
-python3 server.py
+python server.py
 ```
 ### 3. Run the Application
 ```bash
-python3 gui.py
+python gui.py
 ```
