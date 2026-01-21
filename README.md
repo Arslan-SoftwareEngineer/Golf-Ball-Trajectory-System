@@ -26,3 +26,15 @@ A networked application that uses Computer Vision to detect a golf ball's positi
 ### 1. Install Dependencies
 ```bash
 pip install -r requirements.txt
+```
+
+### 2. Start the Server
+The server handles the physics calculations. You must start this **first** so it can listen for incoming connections.
+
+```bash
+python3 server.py
+```
+### 3. Run the Application
+```bash
+python3 gui.py
+```
